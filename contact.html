@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Repère · Nous suivre et nous contacter</title>
+<meta name="description" content="Retrouvez Repère, l'appli épilepsie, sur Instagram et Facebook, téléchargez-la ou écrivez-nous.">
+<link rel="icon" type="image/svg+xml" href="img/icone.svg">
+<link rel="apple-touch-icon" href="img/icone-512.png">
+<meta property="og:image" content="https://repere-app.github.io/repere-app/img/icone-512.png">
+<meta name="theme-color" content="#17383A">
+<style>
+:root{--bg:#17383A;--ink:#FFF4E8;--muted:#BFD3CF;--card:rgba(255,255,255,.08);--line:rgba(255,255,255,.16);--orange:#FF8B5E;--jaune:#FFB547;
+  --font:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{background:radial-gradient(120% 80% at 50% -10%,#225054 0%,var(--bg) 60%);color:var(--ink);font-family:var(--font);
+  display:flex;justify-content:center;padding:max(28px,env(safe-area-inset-top)) 18px 40px}
+main{width:100%;max-width:440px;text-align:center}
+.logo{width:96px;height:96px;margin:6px auto 14px;animation:pose .8s ease-out both}
+.logo svg{width:100%;height:100%}
+h1{font-size:30px;margin:0;letter-spacing:.3px}
+.sous{color:var(--muted);margin:8px 0 26px;line-height:1.5;font-size:16px}
+.liens{display:flex;flex-direction:column;gap:12px}
+a.lien{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);
+  border-radius:18px;padding:14px 16px;font-size:17px;font-weight:600;text-align:left;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  transition:transform .2s ease,background .2s ease;animation:monte .6s ease-out both}
+a.lien:hover,a.lien:focus-visible{background:rgba(255,255,255,.14);transform:translateY(-2px)}
+a.lien:nth-child(2){animation-delay:.08s}a.lien:nth-child(3){animation-delay:.16s}a.lien:nth-child(4){animation-delay:.24s}a.lien:nth-child(5){animation-delay:.32s}
+a.principal{background:var(--jaune);color:#17383A;border-color:var(--jaune)}
+a.principal:hover{background:#FFC46E}
+.ic{width:40px;height:40px;border-radius:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0;background:rgba(255,255,255,.1)}
+a.principal .ic{background:rgba(23,56,58,.12)}
+.ic svg{width:22px;height:22px}
+.txt small{display:block;font-weight:400;font-size:13.5px;opacity:.8;margin-top:2px}
+.histoire{margin-top:28px;color:var(--muted);font-size:14.5px;line-height:1.55}
+footer{margin-top:22px;font-size:12.5px;color:var(--muted)}
+footer a{color:var(--muted)}
+@keyframes monte{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes pose{from{opacity:0;transform:translateY(-8px) scale(.96)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+  <div class="logo" aria-hidden="true">
+    <svg viewBox="0 0 200 200"><ellipse cx="100" cy="150" rx="58" ry="24" fill="#FFF4E8"/><ellipse cx="96" cy="100" rx="40" ry="20" fill="#FF8B5E" transform="rotate(-6 96 100)"/><ellipse cx="104" cy="62" rx="24" ry="14" fill="#FFB547" transform="rotate(8 104 62)"/></svg>
+  </div>
+  <h1>Repère</h1>
+  <p class="sous">L'appli épilepsie qui veille quand vous ne pouvez pas.<br>Gratuite pour les patients.</p>
+
+  <nav class="liens">
+    <a class="lien principal" href="https://repere-app.github.io/repere-app/">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg></span>
+      <span class="txt">Découvrir et télécharger<small>Application Android · en test en Belgique</small></span>
+    </a>
+    <a class="lien" href="https://www.instagram.com/repere_app/">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></span>
+      <span class="txt">Instagram<small>@repere_app</small></span>
+    </a>
+    <a class="lien" href="https://www.facebook.com/share/1Mh1Gxtb9s/">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v6h4v-6h3l.5-4h-3.5V8.8c0-.5.3-.8.5-.8Z"/></svg></span>
+      <span class="txt">Facebook<small>Repère - l'appli épilepsie</small></span>
+    </a>
+    <a class="lien" href="mailto:repere.contact.be@gmail.com">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg></span>
+      <span class="txt">Nous écrire<small>repere.contact.be@gmail.com</small></span>
+    </a>
+    <a class="lien" href="https://repere-app.github.io/repere-app/mode-emploi.html">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 4h10a4 4 0 0 1 4 4v12H9a4 4 0 0 1-4-4Z"/><path d="M9 9h6M9 13h4"/></svg></span>
+      <span class="txt">Mode d'emploi<small>Installer et prendre en main Repère</small></span>
+    </a>
+  </nav>
+
+  <p class="histoire">Repère est né pour faciliter le quotidien de ma femme, qui vit avec l'épilepsie. Je l'ai créé avec mon fils, pour qu'elle — et d'autres — se sentent plus en sécurité au quotidien.</p>
+  <footer>© Repère · <a href="confidentialite.html">Confidentialité</a></footer>
+</main>
+</body>
+</html>
