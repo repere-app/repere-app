@@ -69,12 +69,12 @@ footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:15px}
 <!-- ======================= FRANÇAIS ======================= -->
 <article lang="fr" data-lang="fr">
 <h1>Confidentialité et conditions d'utilisation</h1>
-<p class="muted">Application Repère et site repere-app.github.io · Version du 6 novembre 2026</p>
+<p class="muted">Application Repère et site repere-app.github.io · Version du 17 décembre 2026</p>
 
 <div class="grid">
   <div class="box soft"><b>Tes données restent sur ton téléphone</b>Repère n'a pas de serveur qui reçoit ton suivi. Personne chez Repère ne peut le lire.</div>
   <div class="box soft"><b>Pas de compte, pas de pub</b>Aucune publicité, aucun traceur, aucune revente de données.</div>
-  <div class="box soft"><b>C'est toi qui choisis</b>Rien ne part du téléphone sans une action de ta part ou un réglage que tu as activé (SMS d'alerte, partage du PDF…).</div>
+  <div class="box soft"><b>C'est toi qui choisis</b>Rien ne part du téléphone sans une action de ta part ou un réglage que tu as activé (alerte à tes proches, partage du PDF…).</div>
 </div>
 
 <div class="box warn"><b>Repère ne remplace pas un médecin.</b> Ce n'est pas un dispositif médical : l'appli ne pose pas de diagnostic et ne détecte pas les crises de façon garantie. En cas d'urgence, appelle le 112.</div>
@@ -112,27 +112,29 @@ footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:15px}
 <h2 id="fr-sortie">3. Ce qui peut quitter le téléphone</h2>
 <table>
   <tr><th>Quand</th><th>Quoi, et vers qui</th></tr>
-  <tr><td>Alerte, sortie surveillée, rappel de médicament manqué, test</td><td>Un SMS est envoyé <b>aux proches que tu as choisis</b>, par ton opérateur téléphonique. Il peut contenir ta position (lien Google Maps) et le nom du lieu. Ces envois automatiques peuvent être coupés dans les Réglages.</td></tr>
+  <tr><td>Alerte, sortie surveillée, test : alarme chez tes proches reliés</td><td>Si un proche a relié son téléphone au tien (QR code scanné ensemble), un message lui est envoyé pour faire sonner son téléphone. Il contient ton prénom, le type d'alerte, l'heure et, si elle est connue, ta position et le nom du lieu. Ce message est <b>chiffré sur ton téléphone</b> avec une clé que seuls ton téléphone et celui de ton proche connaissent (échangée par le QR code, jamais par internet). Il passe par un relais (Cloudflare) puis par le service de notifications de Google (Firebase Cloud Messaging), qui ne peuvent pas le lire et <b>ne le gardent pas</b>. Ces services voient seulement l'adresse technique du téléphone à joindre. Ton proche peut répondre « J'y vais » de la même façon. Une simple nouvelle, chiffrée elle aussi, lui est envoyée quand tu sors et quand tu rentres.</td></tr>
+  <tr><td>Alerte, sortie surveillée, rappel de médicament manqué, test : SMS en secours</td><td>Un SMS est aussi envoyé <b>aux proches que tu as choisis</b>, par ton opérateur téléphonique, pour ceux qui n'ont pas l'appli ou pas internet. Il peut contenir ta position (lien Google Maps) et le nom du lieu. L'envoi automatique peut être coupé dans les Réglages.</td></tr>
   <tr><td>Transcription du débrief vocal</td><td>Quand c'est possible, la voix est transformée en texte <b>sur le téléphone</b>. Sinon, Android utilise le service de reconnaissance vocale de Google, qui reçoit l'audio le temps de la transcription.</td></tr>
   <tr><td>Position (alerte, sortie surveillée, lieu de l'absence)</td><td>Elle est obtenue par les services de localisation de Google Play sur ton téléphone.</td></tr>
   <tr><td>Sauvegarde du téléphone</td><td>Si la sauvegarde Google est activée sur ton téléphone, Android peut copier les données de l'appli dans ton compte Google (de façon chiffrée sur les versions récentes d'Android). Tu peux la désactiver dans les réglages du téléphone.</td></tr>
   <tr><td>Partage du résumé PDF ou d'une sauvegarde</td><td>Uniquement quand tu appuies sur partager, vers l'appli ou la personne que tu choisis (mail, messagerie, médecin…).</td></tr>
   <tr><td>Vérification de l'accès (version de test)</td><td>L'appli lit une liste publique sur GitHub pour savoir si l'accès de testeur est toujours ouvert. Aucune donnée personnelle n'est envoyée ; GitHub voit seulement l'adresse internet du téléphone, comme pour n'importe quelle page web.</td></tr>
 </table>
-<p>Ces services (opérateur, Google, GitHub) appliquent leurs propres règles de confidentialité.</p>
+<p>Ces services (opérateur, Google, Cloudflare, GitHub) appliquent leurs propres règles de confidentialité. Rien de ton suivi n'est jamais enregistré en dehors de ton téléphone.</p>
 
 <h2 id="fr-perm">4. Les autorisations</h2>
 <ul>
   <li><b>Micro</b> : enregistrer le débrief vocal et, si tu l'actives, garder en mémoire les dernières minutes de son.</li>
-  <li><b>Position</b> : indiquer où tu es dans les SMS d'alerte et noter le lieu de l'absence.</li>
-  <li><b>SMS</b> : prévenir tes proches automatiquement.</li>
+  <li><b>Position</b> : indiquer où tu es dans les alertes et noter le lieu de l'absence.</li>
+  <li><b>SMS</b> : prévenir tes proches par SMS, en secours.</li>
+  <li><b>Caméra</b> : scanner le QR code d'un proche pour le relier, et filmer une absence si tu le choisis.</li>
   <li><b>Notifications, alarmes, écran verrouillé</b> : rappels de médicaments, de rendez-vous, alerte plein écran.</li>
   <li><b>Batterie et capteurs</b> : faire fonctionner la sortie surveillée (comptage des pas, détection d'arrêt brusque ou de chute) même écran éteint.</li>
 </ul>
 <p>Tu peux retirer chaque autorisation à tout moment dans les réglages du téléphone. Certaines fonctions ne marcheront alors plus.</p>
 
 <h2 id="fr-proches">5. Les proches</h2>
-<p>Le nom et le numéro des proches que tu ajoutes restent sur ton téléphone. Préviens-les qu'ils peuvent recevoir des SMS de Repère. L'appli peut leur envoyer un SMS de test pour qu'ils le sachent.</p>
+<p>Le nom et le numéro des proches que tu ajoutes restent sur ton téléphone. Préviens-les qu'ils peuvent recevoir des alertes et des SMS de Repère. Un proche peut installer Repère en mode proche et relier son téléphone au tien par QR code : il ne voit alors que les alertes et les nouvelles que ton téléphone lui envoie, jamais ton suivi. Tu peux retirer un proche relié à tout moment (Réglages › Proches qui ont Repère) ; ses alertes reçues restent sur son téléphone. L'appli peut faire sonner ses proches pour un test.</p>
 
 <h2 id="fr-site">6. Le site et le formulaire de contact</h2>
 <ul>
@@ -187,12 +189,12 @@ footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:15px}
 <!-- ======================= NEDERLANDS ======================= -->
 <article lang="nl" data-lang="nl" hidden>
 <h1>Privacy en gebruiksvoorwaarden</h1>
-<p class="muted">App Repère en website repere-app.github.io · Versie van 6 november 2026</p>
+<p class="muted">App Repère en website repere-app.github.io · Versie van 17 december 2026</p>
 
 <div class="grid">
   <div class="box soft"><b>Je gegevens blijven op je telefoon</b>Repère heeft geen server die je opvolging ontvangt. Niemand bij Repère kan ze lezen.</div>
   <div class="box soft"><b>Geen account, geen reclame</b>Geen advertenties, geen trackers, geen verkoop van gegevens.</div>
-  <div class="box soft"><b>Jij beslist</b>Er vertrekt niets van je telefoon zonder een actie van jou of een instelling die je hebt aangezet (alarm-sms, pdf delen…).</div>
+  <div class="box soft"><b>Jij beslist</b>Er vertrekt niets van je telefoon zonder een actie van jou of een instelling die je hebt aangezet (alarm naar je naasten, pdf delen…).</div>
 </div>
 
 <div class="box warn"><b>Repère vervangt geen arts.</b> Het is geen medisch hulpmiddel: de app stelt geen diagnose en detecteert aanvallen niet gegarandeerd. Bel in een noodgeval 112.</div>
@@ -230,27 +232,29 @@ footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:15px}
 <h2 id="nl-sortie">3. Wat de telefoon kan verlaten</h2>
 <table>
   <tr><th>Wanneer</th><th>Wat, en naar wie</th></tr>
-  <tr><td>Alarm, bewaakte uitstap, vergeten medicijn, test</td><td>Er wordt een sms gestuurd <b>naar de naasten die je gekozen hebt</b>, via je telefoonoperator. Die kan je locatie bevatten (Google Maps-link) en de naam van de plaats. Automatische sms'en kun je uitzetten in de Instellingen.</td></tr>
+  <tr><td>Alarm, bewaakte uitstap, test: alarm bij je verbonden naasten</td><td>Als een naaste zijn of haar telefoon met de jouwe verbonden heeft (samen een QR-code gescand), krijgt die een bericht dat de telefoon laat afgaan. Het bevat je voornaam, het soort alarm, het uur en, als die gekend is, je locatie en de naam van de plaats. Dit bericht wordt <b>op je telefoon versleuteld</b> met een sleutel die alleen jouw telefoon en die van je naaste kennen (uitgewisseld via de QR-code, nooit via internet). Het gaat via een doorgeefdienst (Cloudflare) en de meldingsdienst van Google (Firebase Cloud Messaging), die het niet kunnen lezen en <b>niet bewaren</b>. Die diensten zien alleen het technische adres van de telefoon. Je naaste kan op dezelfde manier « Ik kom eraan » antwoorden. Als je weggaat en thuiskomt, krijgt die een eenvoudig bericht, ook versleuteld.</td></tr>
+  <tr><td>Alarm, bewaakte uitstap, vergeten medicijn, test: sms als reserve</td><td>Er wordt ook een sms gestuurd <b>naar de naasten die je gekozen hebt</b>, via je telefoonoperator, voor wie de app of internet niet heeft. Die kan je locatie bevatten (Google Maps-link) en de naam van de plaats. Automatisch versturen kun je uitzetten in de Instellingen.</td></tr>
   <tr><td>Uitschrijven van de gesproken debriefing</td><td>Waar mogelijk wordt de stem <b>op de telefoon</b> omgezet in tekst. Anders gebruikt Android de spraakherkenning van Google, die de audio ontvangt voor de omzetting.</td></tr>
   <tr><td>Locatie (alarm, bewaakte uitstap, plaats van de absence)</td><td>Ze wordt bepaald via de locatiediensten van Google Play op je telefoon.</td></tr>
   <tr><td>Back-up van de telefoon</td><td>Als de Google-back-up op je telefoon aan staat, kan Android de app-gegevens naar je Google-account kopiëren (versleuteld op recente Android-versies). Je kunt dat uitzetten in de instellingen van de telefoon.</td></tr>
   <tr><td>Pdf-overzicht of back-up delen</td><td>Alleen als je op delen tikt, naar de app of persoon die jij kiest.</td></tr>
   <tr><td>Toegangscontrole (testversie)</td><td>De app leest een openbare lijst op GitHub om te weten of de testtoegang nog open is. Er worden geen persoonsgegevens verstuurd; GitHub ziet alleen het internetadres van de telefoon, zoals bij elke webpagina.</td></tr>
 </table>
-<p>Deze diensten (operator, Google, GitHub) hebben hun eigen privacyregels.</p>
+<p>Deze diensten (operator, Google, Cloudflare, GitHub) hebben hun eigen privacyregels. Niets van je opvolging wordt ooit buiten je telefoon bewaard.</p>
 
 <h2 id="nl-perm">4. De toestemmingen</h2>
 <ul>
   <li><b>Microfoon</b>: de gesproken debriefing opnemen en, als je dat aanzet, de laatste minuten geluid bijhouden.</li>
-  <li><b>Locatie</b>: aangeven waar je bent in de alarm-sms en de plaats van de absence noteren.</li>
-  <li><b>Sms</b>: je naasten automatisch verwittigen.</li>
+  <li><b>Locatie</b>: aangeven waar je bent in de alarmen en de plaats van de absence noteren.</li>
+  <li><b>Sms</b>: je naasten per sms verwittigen, als reserve.</li>
+  <li><b>Camera</b>: de QR-code van een naaste scannen om die te verbinden, en een absence filmen als je dat kiest.</li>
   <li><b>Meldingen, alarmen, vergrendeld scherm</b>: herinneringen voor medicijnen en afspraken, alarm op volledig scherm.</li>
   <li><b>Batterij en sensoren</b>: de bewaakte uitstap laten werken (stappen tellen, plotse stop of val detecteren), ook met het scherm uit.</li>
 </ul>
 <p>Je kunt elke toestemming altijd intrekken in de instellingen van de telefoon. Sommige functies werken dan niet meer.</p>
 
 <h2 id="nl-proches">5. Je naasten</h2>
-<p>De naam en het nummer van je naasten blijven op je telefoon. Laat hen weten dat ze sms'en van Repère kunnen krijgen. De app kan een test-sms sturen zodat ze het weten.</p>
+<p>De naam en het nummer van je naasten blijven op je telefoon. Laat hen weten dat ze alarmen en sms'en van Repère kunnen krijgen. Een naaste kan Repère installeren in de naastenmodus en zijn of haar telefoon via een QR-code met de jouwe verbinden: die ziet dan alleen de alarmen en berichten die jouw telefoon stuurt, nooit je opvolging. Je kunt een verbonden naaste altijd verwijderen (Instellingen › Naasten met Repère); de ontvangen alarmen blijven op diens telefoon. De app kan je naasten laten afgaan om te testen.</p>
 
 <h2 id="nl-site">6. De website en het contactformulier</h2>
 <ul>
@@ -305,12 +309,12 @@ footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:15px}
 <!-- ======================= ENGLISH ======================= -->
 <article lang="en" data-lang="en" hidden>
 <h1>Privacy and terms of use</h1>
-<p class="muted">Repère app and website repere-app.github.io · Version of 6 November 2026</p>
+<p class="muted">Repère app and website repere-app.github.io · Version of 17 December 2026</p>
 
 <div class="grid">
   <div class="box soft"><b>Your data stays on your phone</b>Repère has no server that receives your records. Nobody at Repère can read them.</div>
   <div class="box soft"><b>No account, no ads</b>No advertising, no trackers, no selling of data.</div>
-  <div class="box soft"><b>You decide</b>Nothing leaves the phone without an action from you or a setting you turned on (alert texts, sharing the PDF…).</div>
+  <div class="box soft"><b>You decide</b>Nothing leaves the phone without an action from you or a setting you turned on (alerts to your loved ones, sharing the PDF…).</div>
 </div>
 
 <div class="box warn"><b>Repère does not replace a doctor.</b> It is not a medical device: the app does not diagnose and does not reliably detect seizures. In an emergency, call 112.</div>
@@ -348,27 +352,29 @@ footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:15px}
 <h2 id="en-sortie">3. What can leave the phone</h2>
 <table>
   <tr><th>When</th><th>What, and to whom</th></tr>
-  <tr><td>Alert, guarded outing, missed medication, test</td><td>A text is sent <b>to the loved ones you chose</b>, through your phone operator. It may include your location (Google Maps link) and the name of the place. Automatic texts can be turned off in Settings.</td></tr>
+  <tr><td>Alert, guarded outing, test: alarm on your connected loved ones' phones</td><td>If a loved one has connected their phone to yours (QR code scanned together), they get a message that makes their phone ring. It contains your first name, the kind of alert, the time and, if known, your location and the name of the place. This message is <b>encrypted on your phone</b> with a key only your phone and theirs know (exchanged through the QR code, never over the internet). It goes through a relay (Cloudflare) and Google's notification service (Firebase Cloud Messaging), which cannot read it and <b>do not keep it</b>. These services only see the technical address of the phone to reach. Your loved one can answer "On my way" the same way. A simple note, also encrypted, is sent when you go out and when you get home.</td></tr>
+  <tr><td>Alert, guarded outing, missed medication, test: backup text</td><td>A text is also sent <b>to the loved ones you chose</b>, through your phone operator, for those without the app or without internet. It may include your location (Google Maps link) and the name of the place. Automatic sending can be turned off in Settings.</td></tr>
   <tr><td>Transcribing the voice debrief</td><td>When possible, speech is turned into text <b>on the phone</b>. Otherwise Android uses Google's speech recognition service, which receives the audio for the transcription.</td></tr>
   <tr><td>Location (alert, guarded outing, place of the absence)</td><td>It comes from Google Play location services on your phone.</td></tr>
   <tr><td>Phone backup</td><td>If Google backup is on, Android may copy the app's data to your Google account (encrypted on recent Android versions). You can turn it off in the phone's settings.</td></tr>
   <tr><td>Sharing the PDF summary or a backup</td><td>Only when you tap share, to the app or person you choose.</td></tr>
   <tr><td>Access check (test version)</td><td>The app reads a public list on GitHub to know whether tester access is still open. No personal data is sent; GitHub only sees the phone's internet address, as with any web page.</td></tr>
 </table>
-<p>These services (operator, Google, GitHub) have their own privacy rules.</p>
+<p>These services (operator, Google, Cloudflare, GitHub) have their own privacy rules. Nothing from your tracking is ever stored outside your phone.</p>
 
 <h2 id="en-perm">4. Permissions</h2>
 <ul>
   <li><b>Microphone</b>: record the voice debrief and, if you turn it on, keep the last minutes of sound in memory.</li>
-  <li><b>Location</b>: say where you are in alert texts and note the place of the absence.</li>
-  <li><b>SMS</b>: alert your loved ones automatically.</li>
+  <li><b>Location</b>: say where you are in alerts and note the place of the absence.</li>
+  <li><b>SMS</b>: alert your loved ones by text, as a backup.</li>
+  <li><b>Camera</b>: scan a loved one's QR code to connect them, and film an absence if you choose to.</li>
   <li><b>Notifications, alarms, lock screen</b>: medication and appointment reminders, full-screen alert.</li>
   <li><b>Battery and sensors</b>: keep the guarded outing working (counting steps, detecting a sudden stop or a fall) with the screen off.</li>
 </ul>
 <p>You can withdraw any permission at any time in the phone's settings. Some features will then stop working.</p>
 
 <h2 id="en-proches">5. Your loved ones</h2>
-<p>The names and numbers of your loved ones stay on your phone. Let them know they may receive texts from Repère. The app can send them a test text so they know.</p>
+<p>The names and numbers of your loved ones stay on your phone. Let them know they may receive alerts and texts from Repère. A loved one can install Repère in loved-one mode and connect their phone to yours with a QR code: they then only see the alerts and notes your phone sends them, never your tracking. You can remove a connected loved one at any time (Settings › Loved ones with Repère); the alerts they received stay on their phone. The app can ring your loved ones as a test.</p>
 
 <h2 id="en-site">6. Website and contact form</h2>
 <ul>
