@@ -72,8 +72,8 @@ footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:15px}
 <main class="wrap">
 <article lang="fr" data-lang="fr">
 <h1>Mode d'emploi pour les testeurs</h1>
-<p class="muted">Installer, activer et bien utiliser Repère · Android 8 ou plus récent</p>
-<p><a class="btn" href="https://repere-app.github.io/repere-app/Repere.apk">⬇ Télécharger Repère</a></p>
+<p class="muted">Installer, activer et bien utiliser Repère · Android, et bientôt iPhone</p>
+<p><span class="btn" style="cursor:default;background:transparent;color:var(--accent);border:2px solid var(--accent)">📱 Bientôt sur le Play Store et l'App Store</span></p>
 <nav class="toc">
   <a href="#fr-install">1. Installer l'appli</a>
   <a href="#fr-activer">2. Activer ton accès</a>
@@ -86,10 +86,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:15px}
   <a href="#fr-montre">9. Ta montre (Wear OS)</a>
 </nav>
 <h2 id="fr-install">1. Installer l'appli</h2>
-<div class="step"><span class="num">1</span><div><h3>Télécharge le fichier</h3><p>Sur ton téléphone Android, appuie sur le bouton ci-dessus. Si Chrome affiche « Ce type de fichier peut être dangereux », appuie sur <b>Télécharger quand même</b> : c'est normal pour une appli qui n'est pas encore sur le Play Store.</p></div></div>
-<div class="step"><span class="num">2</span><div><h3>Ouvre le fichier</h3><p>Ouvre la notification de téléchargement, ou le dossier Téléchargements, et touche <b>Repere.apk</b>.</p></div></div>
-<div class="step"><span class="num">3</span><div><h3>Autorise l'installation</h3><p>La première fois, Android demande d'autoriser l'installation d'applis depuis ton navigateur : touche <b>Paramètres</b>, active <b>Autoriser depuis cette source</b>, puis reviens en arrière.</p></div></div>
-<div class="step"><span class="num">4</span><div><h3>Installe</h3><p>Touche <b>Installer</b>. Si Play Protect affiche un avertissement, choisis <b>Plus de détails</b> puis <b>Installer quand même</b>.</p></div></div>
+<div class="box soft"><b>Bientôt dans les stores</b><br>Repère arrive bientôt sur le <b>Play Store</b> (Android) et l'<b>App Store</b> (iPhone). Tu l'installeras comme n'importe quelle autre appli, en cherchant « Repère ». En attendant, laisse-nous ton adresse dans le formulaire de la <a href="https://repere-app.github.io/repere-app/#contact">page d'accueil</a> : on te prévient dès qu'elle est disponible.</div>
 <h2 id="fr-activer">2. Activer ton accès</h2>
 <div class="step"><span class="num">1</span><div><h3>Ton code appareil</h3><p>À la première ouverture, Repère affiche un <b>code appareil</b> propre à ton téléphone. Envoie-le à l'équipe Repère avec le bouton prévu.</p></div></div>
 <div class="step"><span class="num">2</span><div><h3>Ton accès</h3><p>L'équipe te renvoie un <b>nom de profil</b>, un <b>code d'accès</b> et un <b>mot de passe</b>. Recopie le nom exactement comme il t'a été communiqué.</p></div></div>
@@ -116,7 +113,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:15px}
 <li><b>Commande vocale</b> : Active-la dans Réglages, puis dis « Ok Google, ouvre Absence Repère ».</li>
 </ul>
 <h2 id="fr-maj">7. Mettre à jour</h2>
-<div class="box warn">Quand une nouvelle version sort, télécharge-la avec le même bouton et installe-la <b>par-dessus</b> l'ancienne : tes données sont gardées. <b>Ne désinstalle pas</b> Repère avant, sinon tout ce que tu as noté est effacé. Par précaution, fais de temps en temps une sauvegarde dans les Réglages. Le numéro de ta version est affiché en bas des Réglages.</div>
+<div class="box warn">Les nouvelles versions arriveront par le Play Store ou l'App Store, comme pour tes autres applis : tes données sont gardées. <b>Ne désinstalle pas</b> Repère, sinon tout ce que tu as noté est effacé. Par précaution, fais de temps en temps une sauvegarde dans les Réglages. Le numéro de ta version est affiché en bas des Réglages.</div>
 <h2 id="fr-probleme">8. Un problème ?</h2>
 <p>Écris à <a href="mailto:repere.contact.be@gmail.com">repere.contact.be@gmail.com</a> en indiquant le modèle de ton téléphone, ta version de Repère (en bas des Réglages) et ce qui s'est passé. Une capture d'écran aide beaucoup.</p>
 <h2 id="fr-montre">9. Ta montre (Wear OS)</h2>
@@ -127,15 +124,15 @@ footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:15px}
 <div class="box"><b>Ton prochain rendez-vous</b>Visible en bas de l'écran, avec le lieu et le nombre de questions notées pour le neurologue.</div>
 </div>
 <h3>Installer l'appli montre</h3>
-<div class="box soft">L'appli montre n'est pas encore sur le Play Store : elle s'installe depuis un ordinateur. <b>Le plus simple : demande à l'équipe Repère de l'installer pour toi.</b> Si tu es à l'aise avec l'informatique :<br>1. Sur la montre : Paramètres › Système › À propos › Versions, touche 7 fois <b>Version du logiciel</b> pour activer les options pour les développeurs.<br>2. Dans Paramètres › Options pour les développeurs, active <b>Débogage ADB</b> et <b>Débogage via Wi-Fi</b>.<br>3. Sur un ordinateur relié au même Wi-Fi, avec les outils Android (adb) : <code>adb pair</code> puis <code>adb connect</code> avec l'adresse affichée par la montre, puis <code>adb install RepereMontre.apk</code>.<br><a href="https://repere-app.github.io/repere-app/RepereMontre.apk">⬇ RepereMontre.apk</a></div>
+<div class="box soft">L'appli montre arrivera sur le Play Store en même temps que l'appli du téléphone. Tu l'installeras directement depuis ta montre.</div>
 <p class="muted">Dans l'appli du téléphone, <b>Réglages › Montre connectée</b> indique si une montre avec Repère est reliée.</p>
 <p class="muted"><a href="confidentialite.html#fr">Confidentialité et conditions</a></p>
 </article>
 
 <article lang="nl" data-lang="nl" hidden>
 <h1>Handleiding voor testers</h1>
-<p class="muted">Repère installeren, activeren en goed gebruiken · Android 8 of nieuwer</p>
-<p><a class="btn" href="https://repere-app.github.io/repere-app/Repere.apk">⬇ Repère downloaden</a></p>
+<p class="muted">Repère installeren, activeren en goed gebruiken · Android, en binnenkort iPhone</p>
+<p><span class="btn" style="cursor:default;background:transparent;color:var(--accent);border:2px solid var(--accent)">📱 Binnenkort in de Play Store en de App Store</span></p>
 <nav class="toc">
   <a href="#nl-install">1. De app installeren</a>
   <a href="#nl-activer">2. Je toegang activeren</a>
@@ -148,10 +145,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:15px}
   <a href="#nl-montre">9. Je horloge (Wear OS)</a>
 </nav>
 <h2 id="nl-install">1. De app installeren</h2>
-<div class="step"><span class="num">1</span><div><h3>Download het bestand</h3><p>Tik op je Android-telefoon op de knop hierboven. Toont Chrome « Dit type bestand kan schadelijk zijn », tik dan op <b>Toch downloaden</b>: dat is normaal voor een app die nog niet in de Play Store staat.</p></div></div>
-<div class="step"><span class="num">2</span><div><h3>Open het bestand</h3><p>Open de downloadmelding of de map Downloads en tik op <b>Repere.apk</b>.</p></div></div>
-<div class="step"><span class="num">3</span><div><h3>Sta de installatie toe</h3><p>De eerste keer vraagt Android om installaties vanuit je browser toe te staan: tik op <b>Instellingen</b>, zet <b>Toestaan van deze bron</b> aan en ga terug.</p></div></div>
-<div class="step"><span class="num">4</span><div><h3>Installeer</h3><p>Tik op <b>Installeren</b>. Toont Play Protect een waarschuwing, kies dan <b>Meer details</b> en <b>Toch installeren</b>.</p></div></div>
+<div class="box soft"><b>Binnenkort in de stores</b><br>Repère komt binnenkort in de <b>Play Store</b> (Android) en de <b>App Store</b> (iPhone). Je installeert het zoals elke andere app, door « Repère » te zoeken. Laat ondertussen je adres achter in het formulier op de <a href="https://repere-app.github.io/repere-app/#contact">startpagina</a>: we laten het je weten zodra de app beschikbaar is.</div>
 <h2 id="nl-activer">2. Je toegang activeren</h2>
 <div class="step"><span class="num">1</span><div><h3>Je toestelcode</h3><p>Bij de eerste opening toont Repère een <b>toestelcode</b> die bij je telefoon hoort. Stuur die naar het Repère-team met de knop.</p></div></div>
 <div class="step"><span class="num">2</span><div><h3>Je toegang</h3><p>Het team stuurt je een <b>profielnaam</b>, een <b>toegangscode</b> en een <b>wachtwoord</b>. Neem de naam precies over zoals hij werd meegedeeld.</p></div></div>
@@ -178,7 +172,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:15px}
 <li><b>Spraakopdracht</b>: Zet ze aan in Instellingen en zeg « Hey Google, open Absence Repère ».</li>
 </ul>
 <h2 id="nl-maj">7. Bijwerken</h2>
-<div class="box warn">Komt er een nieuwe versie, download ze dan met dezelfde knop en installeer ze <b>over</b> de oude heen: je gegevens blijven bewaard. <b>Verwijder</b> Repère niet eerst, anders wordt alles gewist. Maak voor de zekerheid af en toe een back-up in de Instellingen. Je versienummer staat onderaan in de Instellingen.</div>
+<div class="box warn">Nieuwe versies komen via de Play Store of de App Store, zoals bij je andere apps: je gegevens blijven bewaard. <b>Verwijder</b> Repère niet, anders wordt alles wat je noteerde gewist. Maak voor de zekerheid af en toe een back-up in de Instellingen. Je versienummer staat onderaan de Instellingen.</div>
 <h2 id="nl-probleme">8. Een probleem?</h2>
 <p>Schrijf naar <a href="mailto:repere.contact.be@gmail.com">repere.contact.be@gmail.com</a> met het model van je telefoon, je versie van Repère (onderaan in de Instellingen) en wat er gebeurde. Een schermafbeelding helpt veel.</p>
 <h2 id="nl-montre">9. Je horloge (Wear OS)</h2>
@@ -189,15 +183,15 @@ footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:15px}
 <div class="box"><b>Je volgende afspraak</b>Onderaan het scherm, met de plaats en het aantal genoteerde vragen voor de neuroloog.</div>
 </div>
 <h3>De horloge-app installeren</h3>
-<div class="box soft">De horloge-app staat nog niet in de Play Store: ze wordt vanaf een computer geïnstalleerd. <b>Het eenvoudigst: vraag het Repère-team om ze voor jou te installeren.</b> Als je handig bent met computers:<br>1. Op het horloge: Instellingen › Systeem › Over › Versies, tik 7 keer op <b>Softwareversie</b> om de ontwikkelaarsopties te activeren.<br>2. In Instellingen › Ontwikkelaarsopties: zet <b>ADB-foutopsporing</b> en <b>Foutopsporing via wifi</b> aan.<br>3. Op een computer op hetzelfde wifi, met de Android-tools (adb): <code>adb pair</code> en <code>adb connect</code> met het adres dat het horloge toont, daarna <code>adb install RepereMontre.apk</code>.<br><a href="https://repere-app.github.io/repere-app/RepereMontre.apk">⬇ RepereMontre.apk</a></div>
+<div class="box soft">De horloge-app komt samen met de telefoon-app in de Play Store. Je installeert ze dan rechtstreeks vanaf je horloge.</div>
 <p class="muted">In de telefoon-app toont <b>Instellingen › Smartwatch</b> of er een horloge met Repère gekoppeld is.</p>
 <p class="muted"><a href="confidentialite.html#nl">Privacy en voorwaarden</a></p>
 </article>
 
 <article lang="en" data-lang="en" hidden>
 <h1>User guide for testers</h1>
-<p class="muted">Install, activate and use Repère · Android 8 or newer</p>
-<p><a class="btn" href="https://repere-app.github.io/repere-app/Repere.apk">⬇ Download Repère</a></p>
+<p class="muted">Install, activate and use Repère · Android, and soon iPhone</p>
+<p><span class="btn" style="cursor:default;background:transparent;color:var(--accent);border:2px solid var(--accent)">📱 Coming soon to the Play Store and App Store</span></p>
 <nav class="toc">
   <a href="#en-install">1. Install the app</a>
   <a href="#en-activer">2. Activate your access</a>
@@ -210,10 +204,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:15px}
   <a href="#en-montre">9. Your watch (Wear OS)</a>
 </nav>
 <h2 id="en-install">1. Install the app</h2>
-<div class="step"><span class="num">1</span><div><h3>Download the file</h3><p>On your Android phone, tap the button above. If Chrome says « This type of file can harm your device », tap <b>Download anyway</b>: that's normal for an app not yet on the Play Store.</p></div></div>
-<div class="step"><span class="num">2</span><div><h3>Open the file</h3><p>Open the download notification or the Downloads folder and tap <b>Repere.apk</b>.</p></div></div>
-<div class="step"><span class="num">3</span><div><h3>Allow the installation</h3><p>The first time, Android asks you to allow installs from your browser: tap <b>Settings</b>, turn on <b>Allow from this source</b>, then go back.</p></div></div>
-<div class="step"><span class="num">4</span><div><h3>Install</h3><p>Tap <b>Install</b>. If Play Protect shows a warning, choose <b>More details</b> then <b>Install anyway</b>.</p></div></div>
+<div class="box soft"><b>Coming soon to the stores</b><br>Repère is coming soon to the <b>Play Store</b> (Android) and the <b>App Store</b> (iPhone). You'll install it like any other app, by searching for "Repère". Meanwhile, leave your address in the form on the <a href="https://repere-app.github.io/repere-app/#contact">home page</a>: we'll let you know as soon as it's available.</div>
 <h2 id="en-activer">2. Activate your access</h2>
 <div class="step"><span class="num">1</span><div><h3>Your device code</h3><p>On first launch, Repère shows a <b>device code</b> unique to your phone. Send it to the Repère team with the button provided.</p></div></div>
 <div class="step"><span class="num">2</span><div><h3>Your access</h3><p>The team sends you a <b>profile name</b>, an <b>access code</b> and a <b>password</b>. Type the name exactly as given.</p></div></div>
@@ -240,7 +231,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:15px}
 <li><b>Voice command</b>: Turn it on in Settings, then say « Hey Google, open Absence Repère ».</li>
 </ul>
 <h2 id="en-maj">7. Updating</h2>
-<div class="box warn">When a new version comes out, download it with the same button and install it <b>over</b> the old one: your data is kept. <b>Don't uninstall</b> Repère first, or everything you noted is erased. To be safe, export a backup in Settings now and then. Your version number is shown at the bottom of Settings.</div>
+<div class="box warn">New versions will come through the Play Store or the App Store, like your other apps: your data is kept. <b>Don't uninstall</b> Repère, or everything you noted is erased. To be safe, make a backup in Settings now and then. Your version number is shown at the bottom of Settings.</div>
 <h2 id="en-probleme">8. A problem?</h2>
 <p>Write to <a href="mailto:repere.contact.be@gmail.com">repere.contact.be@gmail.com</a> with your phone model, your Repère version (bottom of Settings) and what happened. A screenshot helps a lot.</p>
 <h2 id="en-montre">9. Your watch (Wear OS)</h2>
@@ -251,7 +242,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:15px}
 <div class="box"><b>Your next appointment</b>Shown at the bottom, with the place and the number of questions noted for the neurologist.</div>
 </div>
 <h3>Installing the watch app</h3>
-<div class="box soft">The watch app isn't on the Play Store yet: it's installed from a computer. <b>The easiest way: ask the Repère team to install it for you.</b> If you're comfortable with computers:<br>1. On the watch: Settings › System › About › Versions, tap <b>Software version</b> 7 times to turn on developer options.<br>2. In Settings › Developer options, turn on <b>ADB debugging</b> and <b>Debug over Wi-Fi</b>.<br>3. On a computer on the same Wi-Fi, with the Android tools (adb): <code>adb pair</code> then <code>adb connect</code> with the address shown on the watch, then <code>adb install RepereMontre.apk</code>.<br><a href="https://repere-app.github.io/repere-app/RepereMontre.apk">⬇ RepereMontre.apk</a></div>
+<div class="box soft">The watch app will come to the Play Store at the same time as the phone app. You'll install it straight from your watch.</div>
 <p class="muted">In the phone app, <b>Settings › Smartwatch</b> shows whether a watch with Repère is linked.</p>
 <p class="muted"><a href="confidentialite.html#en">Privacy and terms</a></p>
 </article>
@@ -285,8 +276,6 @@ footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:15px}
 })();
 </script>
 <script>
-/* lien toujours vers la dernière version : évite que le téléphone ou le serveur resservent un ancien APK gardé en mémoire */
-document.querySelectorAll('a[href$="Repere.apk"]').forEach(function(a){a.href=a.href+'?v='+Date.now();});
 </script>
 </body>
 </html>
