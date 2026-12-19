@@ -120,6 +120,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:15px}
 <table>
   <tr><th>Quand</th><th>Quoi, et vers qui</th></tr>
   <tr><td>Alerte, sortie surveillée, test : <b>alarme chez tes proches reliés</b></td><td>Si un proche a relié son téléphone au tien (QR code scanné ensemble), un message lui est envoyé pour faire sonner son téléphone. Il contient ton prénom, le type d'alerte, l'heure et, si elle est connue, ta position et le nom du lieu. Ce message est <b>chiffré de bout en bout</b> sur ton téléphone avec une clé que seuls ton téléphone et celui de ton proche connaissent (échangée par le QR code, jamais par internet). Il passe par un relais (Cloudflare) puis par le service de notifications de Google (Firebase Cloud Messaging), qui <b>ne peuvent pas le lire</b>. Le relais ne garde rien ; Google ne garde le message que le temps de le livrer (10 minutes au plus pour une alerte, 1 heure pour une nouvelle). Ton proche peut répondre « J'arrive » de la même façon. Une simple nouvelle chiffrée lui est aussi envoyée quand tu sors et quand tu rentres.</td></tr>
+  <tr><td>Médicament pas encore pris (si tu l'actives)</td><td>Les <b>heures</b> de tes prochaines prises pas encore cochées et le délai choisi (jamais le nom des médicaments) sont envoyés à tes proches reliés, chiffrés de la même façon. Leur téléphone les prévient si « Pris » n'est pas touché à temps. Quand tu coches « Pris », une mise à jour annule ce rappel.</td></tr>
   <tr><td>Transcription du débrief vocal</td><td>Quand c'est possible, la voix est transformée en texte <b>sur le téléphone</b>. Sinon, Android ou iOS utilise le service de reconnaissance vocale de Google ou d'Apple, qui reçoit l'audio le temps de la transcription.</td></tr>
   <tr><td>Position (alerte, sortie surveillée, lieu de l'absence)</td><td>Elle est calculée par les services de localisation du téléphone (Google ou Apple). Le nom du lieu est obtenu auprès du service de géocodage du téléphone.</td></tr>
   <tr><td>Sauvegarde du téléphone</td><td>Si la sauvegarde Google ou iCloud est activée sur ton téléphone, le système peut copier les données de l'appli dans ton compte (chiffrées sur les versions récentes). Tu peux la désactiver dans les réglages du téléphone.</td></tr>
@@ -148,7 +149,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:15px}
 
 <h2 id="fr-perm">7. Les autorisations</h2>
 <ul>
-  <li><b>Micro</b> : enregistrer le débrief vocal et, si tu l'actives, garder en mémoire les dernières minutes de son.</li>
+  <li><b>Micro</b> : enregistrer le débrief vocal et, si tu actives la mémoire audio (Android), garder dans la mémoire vive les dernières minutes de son pendant une sortie surveillée. Ce son n'est jamais écrit sur le téléphone ni envoyé, sauf s'il se passe quelque chose : il est alors joint à l'absence notée, sur ton téléphone. Une notification reste affichée tant qu'il écoute.</li>
   <li><b>Caméra</b> : scanner le QR code d'un proche pour le relier, et filmer une absence ou une crise si tu le choisis.</li>
   <li><b>Position</b> : indiquer où tu es dans les alertes et noter le lieu de l'absence.</li>
   <li><b>Notifications, alarmes, plein écran</b> : rappels de médicaments et de rendez-vous, alarme qui sonne chez un proche.</li>
@@ -269,6 +270,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:15px}
 <table>
   <tr><th>Wanneer</th><th>Wat, en naar wie</th></tr>
   <tr><td>Alarm, bewaakte uitstap, test: <b>alarm bij je verbonden naasten</b></td><td>Als een naaste zijn telefoon met de jouwe heeft verbonden (samen een QR-code gescand), krijgt hij een bericht dat zijn telefoon laat rinkelen. Het bevat je voornaam, het soort alarm, het uur en, als die gekend is, je locatie en de naam van de plaats. Dit bericht wordt <b>end-to-end versleuteld</b> op je telefoon met een sleutel die alleen jouw telefoon en die van je naaste kennen (uitgewisseld via de QR-code, nooit via internet). Het gaat via een doorgeefluik (Cloudflare) en daarna via de meldingendienst van Google (Firebase Cloud Messaging), die het <b>niet kunnen lezen</b>. Het doorgeefluik bewaart niets; Google bewaart het bericht alleen zolang nodig om het af te leveren (maximaal 10 minuten voor een alarm, 1 uur voor een nieuwtje). Je naaste kan op dezelfde manier « Ik kom » antwoorden. Er wordt ook een eenvoudig versleuteld nieuwtje gestuurd wanneer je vertrekt en terugkomt.</td></tr>
+  <tr><td>Medicijn nog niet genomen (als je dit inschakelt)</td><td>De <b>uren</b> van je volgende innames die nog niet aangevinkt zijn en de gekozen termijn (nooit de naam van de medicijnen) worden op dezelfde manier versleuteld naar je verbonden naasten gestuurd. Hun telefoon verwittigt hen als « Genomen » niet op tijd aangetikt wordt. Vink je « Genomen » aan, dan annuleert een update die herinnering.</td></tr>
   <tr><td>Uitschrijven van de gesproken debriefing</td><td>Waar mogelijk wordt de stem <b>op de telefoon</b> omgezet in tekst. Anders gebruikt Android of iOS de spraakherkenningsdienst van Google of Apple, die de audio ontvangt zolang de omzetting duurt.</td></tr>
   <tr><td>Locatie (alarm, bewaakte uitstap, plaats van de absence)</td><td>Ze wordt berekend door de locatiediensten van de telefoon (Google of Apple). De naam van de plaats komt van de geocoderingsdienst van de telefoon.</td></tr>
   <tr><td>Back-up van de telefoon</td><td>Als de back-up van Google of iCloud aanstaat, kan het systeem de gegevens van de app naar je account kopiëren (versleuteld op recente versies). Je kunt dit uitschakelen in de instellingen van de telefoon.</td></tr>
@@ -297,7 +299,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:15px}
 
 <h2 id="nl-perm">7. De toestemmingen</h2>
 <ul>
-  <li><b>Microfoon</b>: de gesproken debriefing opnemen en, als je dit inschakelt, de laatste minuten geluid bijhouden.</li>
+  <li><b>Microfoon</b>: de gesproken debriefing opnemen en, als je het audiogeheugen inschakelt (Android), tijdens een bewaakte uitstap de laatste minuten geluid in het werkgeheugen bijhouden. Dat geluid wordt nooit op de telefoon opgeslagen of verstuurd, tenzij er iets gebeurt: dan wordt het bij de genoteerde absence gevoegd, op je telefoon. Zolang het luistert, blijft een melding zichtbaar.</li>
   <li><b>Camera</b>: de QR-code van een naaste scannen om hem te verbinden, en een absence of aanval filmen als je dat wilt.</li>
   <li><b>Locatie</b>: aangeven waar je bent in de alarmen en de plaats van de absence noteren.</li>
   <li><b>Meldingen, alarmen, volledig scherm</b>: herinneringen voor medicijnen en afspraken, alarm dat rinkelt bij een naaste.</li>
@@ -418,6 +420,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:15px}
 <table>
   <tr><th>When</th><th>What, and to whom</th></tr>
   <tr><td>Alert, watched outing, test: <b>alarm on your linked loved ones' phones</b></td><td>If a loved one has linked their phone to yours (QR code scanned together), they receive a message that makes their phone ring. It contains your first name, the type of alert, the time and, if known, your location and the name of the place. This message is <b>end-to-end encrypted</b> on your phone with a key that only your phone and your loved one's phone know (exchanged through the QR code, never over the internet). It passes through a relay (Cloudflare) and then Google's notification service (Firebase Cloud Messaging), which <b>cannot read it</b>. The relay keeps nothing; Google only keeps the message as long as needed to deliver it (at most 10 minutes for an alert, 1 hour for an update). Your loved one can reply "I'm coming" the same way. A simple encrypted update is also sent when you go out and when you get back.</td></tr>
+  <tr><td>Medication not taken yet (if you turn it on)</td><td>The <b>times</b> of your next doses not ticked yet and the chosen delay (never the medicines' names) are sent to your linked loved ones, encrypted the same way. Their phone warns them if "Taken" isn't tapped in time. When you tick "Taken", an update cancels that reminder.</td></tr>
   <tr><td>Transcribing the voice debrief</td><td>Whenever possible, speech is turned into text <b>on the phone</b>. Otherwise Android or iOS uses Google's or Apple's speech recognition service, which receives the audio for the time of the transcription.</td></tr>
   <tr><td>Location (alert, watched outing, place of the absence)</td><td>It is calculated by the phone's location services (Google or Apple). The name of the place comes from the phone's geocoding service.</td></tr>
   <tr><td>Phone backup</td><td>If Google or iCloud backup is on, the system may copy the app's data to your account (encrypted on recent versions). You can turn it off in the phone's settings.</td></tr>
@@ -446,7 +449,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:15px}
 
 <h2 id="en-perm">7. Permissions</h2>
 <ul>
-  <li><b>Microphone</b>: record the voice debrief and, if you turn it on, keep the last minutes of sound in memory.</li>
+  <li><b>Microphone</b>: record the voice debrief and, if you turn on audio memory (Android), keep the last minutes of sound in working memory during a watched outing. This sound is never saved on the phone or sent, unless something happens: it is then added to the recorded absence, on your phone. A notification stays visible while it listens.</li>
   <li><b>Camera</b>: scan a loved one's QR code to link them, and film an absence or seizure if you choose to.</li>
   <li><b>Location</b>: show where you are in alerts and record the place of the absence.</li>
   <li><b>Notifications, alarms, full screen</b>: medicine and appointment reminders, alarm ringing on a loved one's phone.</li>
